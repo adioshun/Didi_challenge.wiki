@@ -9,6 +9,7 @@ Challenge 목표 : Detecting and locating obstacles in 3D space, [평가방법](
 ## 2. Dataset
 
 학습 데이터는 [ROS bag](http://academictorrents.com/details/76352487923a31d47a6029ddebf40d9265e770b5) 파일로 제공됨 
+- 1,2의 차이 살펴 보기(1은 Training), bag파일은 1번에 있음 
 
 A bag contains the synchronized output of several ROS nodes.
 
